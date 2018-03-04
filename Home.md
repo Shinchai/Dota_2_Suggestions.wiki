@@ -1,5 +1,8 @@
 ## Shinchai's Personal Dota 2 suggestions page.
 
+I've moved my efforts to Google drive now, I won't be updating this anymore.  
+[My Google Drive](https://drive.google.com/drive/folders/1uGuExD3QJkjaL_sVaR4j92FL7OIfOep4?usp=sharing)
+
 ***
 
 My current suggestions are:

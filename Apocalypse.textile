@@ -1,0 +1,70 @@
+Hero name		: Apocalypse
+
+Base health regen	: 1.5
+Base mana regen		: 1.5
+Base attack damage	: 26 - 30
+Base attack time	: 1.7
+Base armor		: 6
+Base magic resistance	: 25%
+Base movement speed	: 265
+Base turn rate		: 0.4
+Day/night vision	: 1600/800
+
+Attack animation	: 0.5 + 0.33
+Attack type		: Melee
+Attack range		: 150
+Projectile speed	: Instant
+
+Hero collision size	: 28
+
+Number of legs		: 2
+
+* = Primary attribute.
+Starting attributes + gain per level:
+* STR	: 29 + 3.1
+  AGI		: 12 + 2.4
+  INT		: 8 + 1.6
+
+(Possible list of abilities)
+Abilities:
+--------------------------------------------------------------------------------
+Name: Shadow Orb	| Ability type: Point Target	| Damage Type: Magical	| Does not pierce spell immunity
+
+Description:
+Launches a ball of dark energy. The projectiles passes through units
+and terrain until it reaches max range. Deals Damage every tick to
+any unit it is colliding with. The orb does not lock onto targets.
+
+Projectile Range: 1100/1400/1700/2000
+Projectile Speed: 800/750/700/650
+Projectile DpS: 40/85/130/175
+Tick rate: 4 per second
+
+Manacost: 200 || Cooldown: 18
+--------------------------------------------------------------------------------
+Name: Overcharge		| Ability Type: Hidden, Passive
+
+Description:
+The hero can gain infinite mana from his own base regeneration only(can't overgain from other sources).
+--------------------------------------------------------------------------------
+Name: Apocalypse		| Ability Type: No Target		| Damage Type: Magical	| Does not pierce spell immunity
+
+Description:
+Creates a damaging effect in a radius around the caster. The radius and
+damage depend on the amount of mana past max mana the caster has.
+The ability has a cast time of 0.59 seconds. If the caster has more than
+1000 overmana, he will take damage from this ability after a 2 second
+delay. The self-damage is dealt over 6 seconds.
+
+Base damage: 250
+Base radius: 500
+
+Radius increase per 1 overmana: 0.5
+Damage increase per 1 overmana: 1
+
+Hero role: Strong mid-game hero with unlimited Ultimate power.
+
+
+
+(for 3D modelling purposes)
+Hero theme: Clad in heavy dark grey armor with dark purplish runes.
